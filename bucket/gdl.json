@@ -1,13 +1,13 @@
 {
-    "version": "2026.11.16",
+    "version": "2026.11.23",
     "description": "gallery-dl builds",
     "homepage": "https://github.com/gdl-org/builds",
     "license": "Freeware",
     "notes": "",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gdl-org/builds/releases/download/2026.11.16/gallery-dl_windows.exe",
-            "hash": "fd36bd2f4c116a784f3b2e6c952ba85b5ce42bdf3b17e9a64fb54977f35100b6"
+            "url": "https://github.com/gdl-org/builds/releases/download/2026.11.23/gallery-dl_windows.exe",
+            "hash": "af774766da8a5c4da34c6b094c74a38636995cadf8941d40e792d4f50d9d0ef5"
         }
     },
     "bin": "gdl.exe",
